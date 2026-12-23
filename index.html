@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AG Digital Solution - Graphic Design | Excel Data Analysis | PowerPoint</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#F8F9FF;color:#222}
+header{background:#0B2C5B;color:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+header b{font-size:20px} header b span{color:#FF7A1A}
+.btn{background:#FF7A1A;color:#fff;padding:13px 22px;border:none;border-radius:30px;font-weight:bold;cursor:pointer;text-decoration:none;display:inline-block;font-size:15px}
+.hero{background:linear-gradient(135deg,#0B2C5B,#1A4FA0);color:#fff;padding:35px 20px;text-align:center}
+.hero img.logo{width:180px;height:180px;object-fit:cover;border-radius:20px;border:4px solid #FF7A1A;background:#fff}
+.hero img.owner{width:130px;height:130px;border-radius:50%;object-fit:cover;border:4px solid #FF7A1A;margin:15px auto;display:block;background:#fff}
+.hero h1{font-size:32px;line-height:1.2;margin-top:10px}
+.hero h1 span{color:#FF7A1A}
+.hero p{margin:12px 0;opacity:.92}
+.section{padding:25px 18px;max-width:900px;margin:auto}
+.card{background:#fff;border-radius:16px;padding:20px;margin-bottom:18px;box-shadow:0 4px 15px rgba(0,0,0,.08)}
+.card img{width:100%;border-radius:12px;margin-bottom:12px}
+.card h3{color:#0B2C5B;margin-bottom:8px;font-size:20px}
+.card p{font-size:14px;line-height:1.6;color:#555}
+.price{color:#FF7A1A;font-weight:bold;margin:10px 0}
+.badge{background:#FFF1E6;color:#FF7A1A;padding:5px 12px;border-radius:20px;font-size:12px;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.hero h1{font-size:26px}}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #ddd;border-radius:10px;font-size:15px}
+form{background:#fff;padding:20px;border-radius:16px;box-shadow:0 4px 15px rgba(0,0,0,.1)}
+label{font-weight:bold;font-size:14px}
+footer{background:#0B2C5B;color:#fff;text-align:center;padding:22px;font-size:13px;line-height:1.7}
+.whats{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.testi{background:#FFF7F0;border-left:4px solid #FF7A1A;padding:15px;border-radius:10px;margin-bottom:12px;font-size:14px}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header><b>AG <span>DIGITAL</span> SOLUTION</b><a href="#order" class="btn" style="padding:9px 16px">Order Now</a></header>
+
+<!-- HERO + LOGO + OWNER -->
+<div class="hero">
+<img class="logo" src="logo.jpg" alt="AG Digital Solution Logo">
+<img class="CEO.jpg" src="CEO.jpg " alt="CEO AG Digital Solution" width="200">
+<h1>We Design. <span>We Analyze.</span><br>We Present.</h1>
+<p><b>CEO & Founder - AG Digital Solution</b></p>
+<p>Graphic Design • Data Analysis with Excel • Professional PowerPoint (Microsoft)</p>
+<p>⭐ Quality Work • Fast • Affordable Price • 100% Trusted</p>
+<a href="#order" class="btn">Order Now →</a>
+<br><br>
+<a href="https://wa.me/2348062813795" class="btn" style="background:#25D366">💬 Chat on WhatsApp</a>
+</div>
+
+<div class="section">
+
+<!-- SERVICES -->
+<h2 style="text-align:center;color:#0B2C5B">Our Services</h2>
+<p style="text-align:center;color:#666;font-size:14px;margin:8px 0 20px">Choose the service you want, click Choose This, it will take you to the form</p>
+
+<div class="card">
+<img src="graphic.jpg" alt="Graphic Design">
+<h3>🎨 1. Graphic Design</h3>
+<p>Flyer, Logo, Business Card, Banner, Wedding Card, Social Media Post, Poster, ID Card, Letterhead, Album Cover.</p>
+<p><span class="badge">Logo</span> <span class="badge">Flyer</span> <span class="badge">Banner</span> <span class="badge">Card</span></p>
+<p class="price">Starting from ₦3,000 - Depends on the work</p>
+<button class="btn" onclick="pick('Graphic Design')">Choose This →</button>
+</div>
+
+<div class="card">
+<img src="excel.jpg" alt="Excel Data Analysis">
+<h3>📊 2. Data Analysis - Excel</h3>
+<p>We clean your data, we make you a Dashboard, Chart, Sales Report, Pivot Table, Data Cleaning, in a beautiful Excel you will easily understand.</p>
+<p><span class="badge">Dashboard</span> <span class="badge">Chart</span> <span class="badge">Report</span></p>
+<p class="price">Starting from ₦5,000 - Depends on the work</p>
+<button class="btn" onclick="pick('Data Analysis - Excel')">Choose This →</button>
+</div>
+
+<div class="card">
+<img src="ppt.jpg" alt="PowerPoint">
+<h3>📑 3. PowerPoint - Microsoft</h3>
+<p>Presentation for school, business, church, seminar, project defence - beautiful, attractive, not boring.</p>
+<p><span class="badge">Defence</span> <span class="badge">Business Pitch</span> <span class="badge">Seminar</span></p>
+<p class="price">Starting from ₦4,000 - Depends on the work</p>
+<button class="btn" onclick="pick('PowerPoint Presentation')">Choose This →</button>
+</div>
+
+<!-- WHY US -->
+<h2 style="text-align:center;color:#0B2C5B;margin:20px 0">Why Choose Us?</h2>
+<div class="grid">
+<div class="card"><b>⚡ Fast</b><p>We deliver work on time, we don't delay.</p></div>
+<div class="card"><b>💎 Quality Work</b><p>Modern design, not old-fashioned.</p></div>
+<div class="card"><b>💰 Affordable Price</b><p>Price for everyone, students and business owners.</p></div>
+<div class="card"><b>🔁 Free Revision</b><p>If you don't like it, we will fix it for you until you like it.</p></div>
+</div>
+
+<!-- TESTIMONIALS -->
+<h2 style="text-align:center;color:#0B2C5B;margin:20px 0">What Our Clients Say</h2>
+<div class="testi">"AG Digital Solution made me a very beautiful flyer, my customers increased!" - <b>Musa, Kaduna</b></div>
+<div class="testi">"The Excel Dashboard they made for me made me understand my business very well." - <b>Aisha, Kano</b></div>
+<div class="testi">"My defence presentation was beautiful, I got an A!" - <b>Ibrahim, Zaria</b></div>
+
+<!-- ORDER FORM -->
+<h2 id="order" style="text-align:center;color:#0B2C5B;margin:25px 0">Fill Your Details - We Will Take You To WhatsApp</h2>
+<form onsubmit="sendWhatsApp(event)">
+<label>Your Name *</label>
+<input id="name" required placeholder="Example: Musa Ibrahim">
+<label>Your WhatsApp Number</label>
+<input id="phone" placeholder="080...">
+<label>Which service do you want? *</label>
+<select id="service">
+<option>Graphic Design</option>
+<option>Data Analysis - Excel</option>
+<option>PowerPoint Presentation</option>
+<option>Logo + Branding (All)</option>
+<option>Other Service</option>
+</select>
+<label>Describe the work you want *</label>
+<textarea id="details" rows="4" required placeholder="Example: I want a flyer for my shop, blue colour... I need it tomorrow"></textarea>
+<label>When do you need it?</label>
+<select id="date"><option>Today</option><option>Tomorrow</option><option>Within 2-3 days</option><option>Not Urgent</option></select>
+<button class="btn" style="width:100%;font-size:17px">SUBMIT → Go To WhatsApp</button>
+<p style="text-align:center;font-size:12px;color:#888;margin-top:10px">After you click Submit, our WhatsApp will open directly with your message.</p>
+</form>
+
+</div>
+
+<footer>
+<b style="font-size:16px">AG DIGITAL SOLUTION</b><br>
+WhatsApp: +234 806 281 3795<br>
+Graphic Design | Excel Data Analysis | PowerPoint<br>
+© 2026 AG Digital Solution - All Rights Reserved
+</footer>
+
+<a class="whats" href="https://wa.me/2348062813795" target="_blank">💬</a>
+
+<script>
+function pick(s){document.getElementById('service').value=s;document.getElementById('order').scrollIntoView({behavior:'smooth'});}
+function sendWhatsApp(e){
+e.preventDefault();
+let name=document.getElementById('name').value;
+let phone=document.getElementById('phone').value;
+let service=document.getElementById('service').value;
+let details=document.getElementById('details').value;
+let date=document.getElementById('date').value;
+let msg="Hello AG DIGITAL SOLUTION!%0A%0A"+"My Name: "+name+"%0A"+"My WhatsApp: "+phone+"%0A"+"Service I Want: "+service+"%0A"+"Work Details: "+details+"%0A"+"I Need It: "+date;
+window.open("https://wa.me/2348062813795?text="+msg,"_blank");
+}
+</script>
+</body>
+</html>
